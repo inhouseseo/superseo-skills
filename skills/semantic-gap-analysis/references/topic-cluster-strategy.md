@@ -13,7 +13,7 @@ The mechanism is entity-based: Google builds a topical graph of your site. Deep,
 ## Step-by-Step Process
 
 ### Step 1: Cluster Identification
-1. Use keyword cluster data from to identify natural topic groupings
+1. Use keyword cluster data to identify natural topic groupings
 2. Select 3-5 core clusters aligned with the business's expertise
 3. Each cluster should have a clear pillar topic and 8-15 spoke topics
 4. Map the cluster hierarchy:
@@ -44,10 +44,10 @@ The mechanism is entity-based: Google builds a topical graph of your site. Deep,
 13. Avoid orphan pages (content with zero internal links)
 
 ### Step 4: Content Creation Order
-14. Write the pillar page FIRST -- comprehensive overview (3,000-7,000 words)
-15. Then write spokes in order of priority (search volume x business value)
-16. Update the pillar page each time a new spoke is published
-17. This order ensures the pillar page exists for internal linking from day 1
+14. Publish 3-4 priority spokes first (search volume x business value)
+15. Then publish the pillar page -- overview of the whole topic (3,000-7,000 words) that links to those spokes, and add a link to the pillar in each of them
+16. Publish the remaining spokes in priority order, each linking back to the pillar; update the pillar page each time a new spoke is published
+17. This order means the pillar launches with spokes to link to and links pointing at it, instead of as an orphan
 
 ### Step 5: Cluster Maintenance
 18. Monthly: Review spoke performance, update underperforming content

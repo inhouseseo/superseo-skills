@@ -1,7 +1,7 @@
 # Technique 13: Structured Data & SERP Feature Capture
 
 ## What It Is
-Using structured data (JSON-LD schema markup) and content formatting to capture SERP features -- featured snippets, FAQ dropdowns, How-To cards, and rich results that increase visibility, CTR, and NavBoost signals.
+Using structured data (JSON-LD schema markup) and content formatting to capture SERP features -- featured snippets and rich results that increase visibility, CTR, and NavBoost signals. (Google stopped showing How-To cards in September 2023 and FAQ dropdowns on 7 May 2026.)
 
 ## Why It Works
 SERP features occupy prime real estate above or within organic results. Pages with rich results get 20-40% higher CTR than plain blue links. Higher CTR feeds NavBoost (Google's click-based ranking signal), creating a compound ranking advantage.
@@ -13,7 +13,7 @@ Additionally, structured data is how content gets cited by AI Overviews and AI s
 | Content Type | Target SERP Features | Schema Types |
 |-------------|---------------------|-------------|
 | Blog post | Featured snippet, PAA | Article, FAQPage |
-| How-to guide | HowTo card, Featured snippet | HowTo, FAQPage |
+| How-to guide | Featured snippet, PAA | HowTo, FAQPage |
 | Product page | Product rich result, Review stars | Product, Review, Offer |
 | FAQ page | AI Overview citation, PAA | FAQPage |
 | Comparison | Comparison table, Review stars | Article, Product, Review |
@@ -24,9 +24,9 @@ Additionally, structured data is how content gets cited by AI Overviews and AI s
 ## Step-by-Step Process
 
 ### Step 1: Identify Feature Opportunities
-1. Use SERP feature detection from to see which features appear for target keywords
-2. Search the keyword manually -- what features are currently showing?
-3. Note: featured snippets, PAA boxes, HowTo cards, video carousels
+1. Search the keyword -- what features are currently showing?
+2. Many agent search tools return only titles and URLs. If yours can't show SERP features, say so instead of guessing
+3. Note: featured snippets, PAA boxes, video carousels
 4. Check if any competitor has a SERP feature you could capture
 
 ### Step 2: Content Formatting for Featured Snippets
@@ -104,7 +104,7 @@ Additionally, structured data is how content gets cited by AI Overviews and AI s
 
 Structured data directly impacts AI citation rates:
 - **FAQ schema has 3.2x higher citation rate** in AI Overviews
-- **92% of AI Overview citations** come from top-10 ranking pages -- SERP features help you get there
+- **38% of AI Overview citations** come from top-10 ranking pages in early 2026, down from 76% in mid-2025 ([Ahrefs](https://ahrefs.com/blog/ai-overview-citations-top-10/))
 - **Answer-first formatting** (40-60 word direct answers under H2s) produces +340% AI citations
 - Content with clear schema markup is easier for AI systems to parse and cite
 

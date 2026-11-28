@@ -45,6 +45,8 @@ Target word count = average of top 5 results + 10%. Never pad to hit a number.
 
 If PAA questions appear for this keyword, write them down verbatim. They'll become H2/H3 headings in the outline.
 
+Many agent search tools return only titles and URLs — no PAA box, featured snippet or AI Overview. If yours doesn't show them, say so in the brief and use the question-style headings and FAQ entries from the pages you read instead, labelled as competitor questions. Never invent PAA questions or guess who holds a snippet.
+
 ## Step 4: Identify Content Type
 
 Pick the content type from the SERP pattern. Content types: how-to, definition/explainer, comparison, listicle, product-review, case-study, pillar-page, faq-page, landing-page, service-page, category-page, buying-guide, alternatives-page, pricing-page, location-page.
@@ -56,7 +58,7 @@ Load `references/content-types-overview.md` for the one-screen decision table co
 ### Target Keyword Analysis
 
 - Primary keyword | Apparent difficulty based on SERP competition | Dominant intent
-- Difficulty strategy: Easy SERP (lots of low-DR competitors, mixed intent) = 3-6 months realistic / Moderate (all top results are DR 40+, uniform intent) = 6-12 months / Hard (top results are all DR 60+, highly optimized, long-form) = 12+ month authority play
+- Difficulty strategy: Easy SERP (lots of low-DR competitors, mixed intent) = 3-6 months realistic / Moderate (all top results are DR 40+, uniform intent) = 6-12 months / Hard (top results are all DR 60+, highly optimized, long-form) = 12+ month authority play. You can't read DR from a search or a fetch: judge authority by proxy (known brand or major publisher vs. small or unknown site) and never quote a DR number you didn't measure.
 - Related terms to target on the same page (from what the top pages cover as H2s)
 
 ### SERP Competitive Intelligence
@@ -82,7 +84,7 @@ H1 and H2/H3 structure aligned to search intent and the gap analysis. Include:
 ### Technical Optimization
 - **Title tag**: 50-60 chars, primary keyword near front
 - **Meta description**: 150-160 chars, intent signal + CTA
-- **Schema**: Article / FAQ / HowTo / Product / Review (choose based on content type)
+- **Schema**: Article / FAQ / HowTo / Product / Review (choose based on content type; FAQ and HowTo markup no longer earn a Google rich result, so don't promise one)
 - **Featured snippet format**: paragraph (what is) / ordered list (how to) / table (comparison)
 
 ### E-E-A-T Signals Required

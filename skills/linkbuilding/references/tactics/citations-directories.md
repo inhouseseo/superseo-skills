@@ -42,7 +42,7 @@ Directories serve as independent corroborating signals for your business's exist
 
 - **Chamber of Commerce links are gold**: Often DR 50-70, dofollow, and only cost €50-200/year membership. Most SEOs overlook these because they seem "old school." But they're editorial-quality local links that Google respects.
 - **Use Ahrefs/backlink gap to find COMPETITOR directories**: Don't guess which directories matter. Look at where your competitors are listed and replicate. Your competitor's backlink profile is your directory roadmap.
-- **Data aggregators are force multipliers**: Submit to the 4 major data aggregators (Foursquare, Data Axle, Localeze, Factual) and your listing automatically propagates to 50+ smaller directories.
+- **Data aggregators are force multipliers**: Submit to the major data aggregators (Data Axle, Foursquare, Localeze) and your listing automatically propagates to 50+ smaller directories.
 - **Review sites count as directories**: Submitting to review platforms (G2, TrustPilot, Capterra) gives you both a citation AND social proof. Double benefit.
 - **Look for ".gov" directories**: Many government business registries provide free dofollow links. Search: `site:.gov "business directory" [your state/country]`
 - **Don't ignore paid directories IF they're legitimate**: A $200/year listing on a DR 70 industry directory is far cheaper than any other DR 70 link. Only pay for well-known, editorially curated directories.

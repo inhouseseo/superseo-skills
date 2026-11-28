@@ -36,7 +36,7 @@ Kyle Roof spent more than half a decade running 400+ controlled single-variable 
 
 **1. Keyword position within the title tag does not matter.** Inclusion matters. "First-half placement" is folklore from correlation studies, not causation. When Roof tested beginning vs middle vs end placement, there was no meaningful ranking delta. So when auditing a title tag: check that the primary keyword is *present* and the title *earns the click*. Don't waste a recommendation on "move the keyword to the front."
 
-**2. Schema markup does not directly affect rankings.** Roof's test pages with and without schema ranked identically. Schema drives SERP features (rich results, How-To panels, FAQ accordions, Product cards, Review stars) and those SERP features drive CTR. That's a real lever, just not a ranking lever. When auditing: flag missing schema as a "rich result eligibility" issue in Dimension 6, not as a Dimension 5 ranking problem.
+**2. Schema markup does not directly affect rankings.** Roof's test pages with and without schema ranked identically. Schema drives SERP features (rich results such as Product cards and Review stars) and those SERP features drive CTR. That's a real lever, just not a ranking lever. When auditing: flag missing schema as a "rich result eligibility" issue in Dimension 6, not as a Dimension 5 ranking problem.
 
 **3. Meta description does not affect rankings at all.** Roof's test pages with keyword-stuffed meta descriptions and those with none ranked identically. The meta description test page never even indexed on the metric he was measuring. Meta description is a 100% CTR instrument. When auditing: judge it on clickability, not keyword inclusion.
 

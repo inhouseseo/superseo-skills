@@ -50,6 +50,8 @@ What SERP features are active?
 - Site links
 - Knowledge panel
 
+Report only the features you actually saw. Many agent search tools return titles and URLs without the SERP layout. If that is what you got, say the features could not be observed and list the ones this query type usually triggers (Triggers column in `serp-features-recognition.md`) as an estimate, not a finding.
+
 ## Step 4: SERP Volatility Signal
 
 Can you tell if the SERP is stable or turbulent?
@@ -99,7 +101,7 @@ Specific subtopics or angles that top-ranking pages don't cover well. These are 
 **If the user already has a page ranking:**
 
 **Position diagnosis:**
-- Current position apparent from Google? (If not in top 100, note this)
+- Current position: where the page appeared in the results you saw, or "not visible in this search". A search tool's result list is not a Google rank check, so don't call it a Google position or claim "not in top 100".
 - Compared to the top 3, what's missing? Specific content depth? Word count? Intent alignment?
 
 **Optimization plan:**
@@ -113,7 +115,7 @@ Propose 2 title tag options (max 60 chars) and 1 meta description (max 160 chars
 
 ### Ranking Timeline Estimate
 
-- Current position (or "unranked"): [X]
+- Current position (or "no page yet" / "not visible in this search"): [X]
 - Realistic 90-day target: [Y]
 - Effort: Low (CTR fix) / Medium (content update) / High (new content + internal links)
 

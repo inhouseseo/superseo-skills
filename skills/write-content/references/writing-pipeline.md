@@ -242,7 +242,7 @@ keywords: [Primary keyword, secondary keywords]
 schema_type: [HowTo | FAQ | Article | Product | etc.]
 word_count: [Actual word count]
 quality_score: [0-100]
-tarsnippet data: [paragraph | list | table | none]
+target_snippet: [paragraph | list | table | none]
 ---
 
 # [H1 with primary keyword]

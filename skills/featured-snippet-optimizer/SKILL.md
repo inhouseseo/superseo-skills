@@ -26,7 +26,7 @@ Google the target keyword. Observe:
 - What format is it? Paragraph / ordered list / unordered list / table
 - What's the exact text of the snippet?
 
-Quote the snippet text exactly as shown. If you can't see the SERP, say so — don't reconstruct it from memory.
+Quote the snippet text exactly as shown. If you can't see the SERP, say so — don't reconstruct it from memory. A search tool that returns only result titles and URLs does not show you the SERP: it can't display a featured snippet or AI Overview, so report the snippet status as unverified instead of concluding there is no snippet.
 
 If there's NO featured snippet at all, that's actually good news — the slot is up for grabs.
 
@@ -82,7 +82,6 @@ Provide two versions:
 
 In addition to the answer block, add:
 - An H2 with the exact query phrasing immediately above the answer
-- A short intro of 1-2 sentences between the H2 and the answer (optional, helps scannability)
 - The 40-60 word answer OR the 3-8 step list
 - A deeper explanation AFTER the answer block
 

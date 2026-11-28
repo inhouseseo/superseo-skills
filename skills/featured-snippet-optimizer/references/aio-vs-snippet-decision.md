@@ -47,7 +47,7 @@ Each quadrant has a different rewrite brief. Confusing them is the main reason s
 When the decision lands on "AIO target", the playbook is different from snippet optimization:
 
 - **Structured data** — FAQ schema has a 3.2x higher AIO citation rate. HowTo schema works for procedural content. Both signal to Google that the content is extractable.
-- **Answer-first format** — the same 40-60 word answer blocks that win snippets also win AIO citations. 92% of AI Overview citations come from top-10 ranking pages, so the fundamentals of ranking still apply.
+- **Answer-first format** — the same 40-60 word answer blocks that win snippets also win AIO citations. 38% of AI Overview citations come from top-10 ranking pages in early 2026, down from 76% in mid-2025 ([Ahrefs](https://ahrefs.com/blog/ai-overview-citations-top-10/)), so ranking still helps but no longer guarantees the citation.
 - **Entity-rich writing** — name the specific brands, tools, people, and concepts. AIO citation models extract entities and match them to queries; vague prose gets skipped.
 - **E-E-A-T signals** — author bylines, cited sources, update dates. AIO citations skew toward pages with clear authorship.
 

@@ -106,7 +106,7 @@ Surfer SEO, Clearscope, Frase analyze top-ranking pages and identify patterns. A
 2. **Keyword density > 2%**: Over-optimization triggers Google's keyword stuffing filter. 1-2% is the sweet spot.
 3. **Exact-match keyword forcing**: "Best SEO content writing tools 2026 guide" as a sentence is not natural. Partial matches and variations work fine.
 4. **Ignoring internal linking**: New content without internal links is an island. Google struggles to discover and contextualize it.
-5. **Skipping structured data**: Free SERP real estate (rich snippets, FAQ dropdowns) is left on the table.
+5. **Skipping structured data**: Free SERP real estate (rich results such as review stars and product snippets) is left on the table.
 
 ## Tools Used
 - keyword search -- keyword targets and secondaries

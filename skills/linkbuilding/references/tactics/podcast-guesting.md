@@ -43,7 +43,7 @@ Podcast hosts publish episode pages with guest bios and links. These are genuine
 - **Create a dedicated resource page**: Tell listeners "visit [site.com/go]" — this page can serve as a landing page AND collect additional links when people share it.
 - **Podcast booking services exist**: Podmatch, PodcastGuests.com, MatchMaker.fm connect guests with hosts. Free to use and dramatically increase your appearance rate.
 - **Audio clips → social content → more links**: Clip the best 60 seconds, share as social media content with the podcast tagged. Hosts love this and may link again when resharing.
-- **Syndication multiplier**: A single podcast published on Apple, Spotify, Google Podcasts, Stitcher, and the host's website = 3-5 separate link opportunities from one appearance.
+- **Syndication multiplier**: A single podcast published on Apple, Spotify, YouTube, and the host's website = 3-5 separate link opportunities from one appearance.
 - **"Podcast tour" strategy**: Book 10 appearances in 30 days across different podcasts. The burst of mentions and links creates a notable authority signal.
 
 ## Common Mistakes

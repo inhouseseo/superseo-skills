@@ -75,7 +75,7 @@ H2: Background / Context
 - Publishing without fact-checking (corrections damage E-E-A-T)
 - No "what it means for you" section (readers need impact, not just facts)
 - Not updating the article as the story develops
-- Missing NewsArticle schema (loses Google News and Discover eligibility)
+- Missing NewsArticle schema (not required for Google News or Discover, but it can help Google show better title text, images, and dates)
 - No author byline (news articles without attribution rank poorly)
 - Rewriting the press release without adding original analysis
 

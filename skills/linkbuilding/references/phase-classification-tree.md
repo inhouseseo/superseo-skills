@@ -53,9 +53,9 @@ Only use if the data is already available from Ahrefs, Moz, or Semrush. **DR 0-1
 
 Score the signals. Most sites fall into a clean bucket.
 
-**Foundation phase**: < 12 months old, < 100 indexed pages, no knowledge panel, no news mentions, fragmented social presence, typical DR 0-15.
+**Foundation phase**: < 12 months old, < 20 indexed pages, no knowledge panel, no news mentions, fragmented social presence, typical DR 0-15.
 
-**Growth phase**: 12-36 months, 100-500 pages, small company card in search, some niche news mentions, multiple active social profiles, typical DR 16-40.
+**Growth phase**: 12-36 months, 20-500 pages, small company card in search, some niche news mentions, multiple active social profiles, typical DR 16-40.
 
 **Authority phase**: 36+ months, 500+ pages, full knowledge panel, regular news coverage, full social presence with real engagement, typical DR 41+.
 

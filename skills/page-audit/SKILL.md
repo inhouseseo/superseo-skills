@@ -33,11 +33,13 @@ Fetch the URL and read the full rendered content. Note:
 - Author byline and bio
 - The apparent primary topic and intent
 
+Many fetch tools return the page converted to Markdown, which drops the `<head>`: the title tag, meta description, canonical, meta robots, Open Graph tags and JSON-LD schema never reach you. If your tool can return the raw HTML of the audited URL, read them from it; check you got the real page, not a bot-challenge or error page. Whatever you still could not read, report as "not verifiable from fetch" and score Dimensions 5 and 6 on what you did see. Never infer the title tag or meta description from the H1 or a search-result title, and never report schema as present or missing without having read the page source. JSON-LD added by JavaScript is not in the raw HTML either, so say "none in the raw HTML", not "none". Same rule for anything else your tools can't show, such as image dimensions or mobile rendering: say so instead of scoring a guess.
+
 If the fetch fails or returns incomplete content, ask the user to paste the page content directly.
 
 ## Step 2: Identify the Primary Keyword
 
-From the title, H1, first paragraph, and meta description, determine the primary keyword the page is targeting. State your reasoning in one sentence.
+From the H1, URL slug, first paragraph, and the title and meta description if you could read them, determine the primary keyword the page is targeting. State your reasoning in one sentence.
 
 ## Step 3: Research the SERP
 
@@ -100,7 +102,7 @@ For each dimension: Score (1-10) | What works (specific) | What doesn't (with ex
 
 ### DIMENSION 1: INFORMATION GAIN & ORIGINALITY
 
-The #1 ranking factor nobody talks about openly. Google's [Information Gain patent](https://www.searchenginejournal.com/googles-information-gain-patent-for-ranking-web-pages/524464/) (US11769017B1) rewards content providing NEW information vs the index. This matters more than any on-page SEO trick.
+The #1 ranking factor nobody talks about openly. Google's [Information Gain patent](https://www.searchenginejournal.com/googles-information-gain-patent-for-ranking-web-pages/524464/) (US12013887B2) rewards content providing NEW information vs the index. This matters more than any on-page SEO trick.
 
 - Does this contain ANY information that cannot be found in the current top 10 results? If not, why would Google rank it?
 - Original data, case studies, proprietary frameworks, first-hand experience?
@@ -177,7 +179,7 @@ Kyle Roof's [PageOptimizer Pro](https://www.pageoptimizer.pro) (400+ controlled 
 Prioritize accordingly: a title tag fix is worth more than an alt text fix. Keyword position within the title (beginning / middle / end) does NOT matter per POP test data. Focus on inclusion and CTR appeal.
 
 **Title Tag**
-- Primary keyword in first half?
+- Primary keyword included?
 - Under 60 characters / 580px?
 - Creates a REASON TO CLICK?
 - How does it compare to the top 3 titles?
@@ -196,7 +198,7 @@ Prioritize accordingly: a title tag fix is worth more than an alt text fix. Keyw
 - External links to authoritative primary sources?
 
 **Schema Markup**
-- Appropriate structured data? (Article, FAQ, HowTo, Product)
+- Appropriate structured data? (Article, FAQ, HowTo, Product). Google retired How-to rich results in September 2023 and FAQ rich results in May 2026: never promise a rich result for that markup.
 - Could nested schemas strengthen entity recognition?
 
 ### DIMENSION 6: ENGAGEMENT, DISTRIBUTION & DISCOVERABILITY

@@ -49,7 +49,7 @@ Those three answers map to one of four buckets.
 - Present in 0 of the top 3 competitors.
 - Relevant to the topic's entity space (passes the "would a domain expert expect this to be covered?" test).
 - Has external signal that it matters: People Also Ask boxes, related searches, forum threads, or an obvious hole in the comparison axes.
-- Contributes to Information Gain — the Google patent (US11769017B1) for ranking documents by the novel information they contribute to a query.
+- Contributes to Information Gain — the Google patent (US12013887B2) for ranking documents by the novel information they contribute to a query.
 
 **Action:** Own this angle. This is your differentiation. Opportunity gaps are where you stop competing on coverage and start competing on insight. Treat them as the lead section if the gap is genuinely compelling.
 
