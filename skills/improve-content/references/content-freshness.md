@@ -11,7 +11,7 @@ More importantly, updating content is often MORE effective than creating new con
 - Updates trigger re-crawling and re-evaluation
 - Fresh data in an established page can outrank new pages from competitors
 
-**Data point:** Pages updated with substantial new content saw an average 106% increase in organic traffic (HubSpot, 2024 content refresh study).
+**Data point:** HubSpot increased monthly organic search views of the old posts it optimized by an average of 106% (HubSpot, "historical optimization" project).
 
 ## Step-by-Step Process
 

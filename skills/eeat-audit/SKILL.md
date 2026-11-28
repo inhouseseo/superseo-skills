@@ -26,7 +26,7 @@ Fetch and read the full rendered page. Note everything that could be an E-E-A-T 
 - Specific anecdotes, names, numbers, dates
 - Original photos, screenshots, diagrams
 - Quoted sources, linked references
-- Schema markup (Person, Author, Organization)
+- Schema markup (Person, Author, Organization) — JSON-LD sits in the page source, and fetch tools that convert the page to Markdown drop it. If your tool can return the raw HTML, look for `application/ld+json` blocks there; if it can't, report schema as "not verifiable from fetch", never as missing
 - About page linked from the article
 - External references to the author or publication
 

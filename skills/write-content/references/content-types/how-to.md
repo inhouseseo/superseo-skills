@@ -41,7 +41,7 @@ H2: Next steps / Related guides
 1,500-3,000 words (intent-dependent -- simple tasks shorter, complex tasks longer)
 
 ## Schema Markup
-- **Primary:** HowTo (with step-by-step structured data)
+- **Primary:** HowTo (with step-by-step structured data -- for machine readability only; Google retired the How-to rich result in September 2023)
 - **Secondary:** FAQ (for the FAQ section)
 
 ## Featured Snippet Strategy

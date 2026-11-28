@@ -16,7 +16,7 @@ These are the target ranges. Think of them as a budget, not a formula:
 
 | Category | Safe range | What counts |
 |---|---|---|
-| **Branded** | 40-55% | Your business name, domain name, founder name (e.g., "Acme", "acme.com", "Acme Tools") |
+| **Branded** | 40-50% | Your business name, domain name, founder name (e.g., "Acme", "acme.com", "Acme Tools") |
 | **Naked URL** | 15-20% | The literal URL as the anchor (e.g., "https://acme.com/blog/post") |
 | **Generic** | 15-20% | "click here", "read more", "this article", "check it out", "source" |
 | **Partial match** | 10-15% | Anchors containing your target keyword plus other words (e.g., "this guide to email marketing") |

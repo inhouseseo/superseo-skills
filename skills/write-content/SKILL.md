@@ -133,7 +133,7 @@ delve, landscape (metaphorical), testament, leverage, utilize, robust, seamless,
 - Primary keyword in meta title, H1, first 100 words, 2-3 H2s. ~2% body density, naturally distributed.
 - Place a 40-60 word direct answer immediately after the most important H2 — targets featured snippets. "How" queries get ordered lists, "what is" gets paragraphs, comparisons get tables.
 - Weave 2-3 PAA questions into the article as H2/H3 headings with direct answers.
-- Include 3-5 internal links per 1,000 words. Use descriptive anchor text — never "click here."
+- Include 3-5 internal links per 1,000 words. Use descriptive anchor text — never "click here." Link only to pages you know exist (from the business context, the site's sitemap, or pages you fetched); never invent a URL.
 - Front-load value. The first screen is the highest-value real estate. No preamble paragraphs.
 
 ### Long Article Strategy (1,500+ words)
