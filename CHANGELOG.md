@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-11-28
+
+### Changed
+
+- **Grounded web-only steps.** Most fetch tools return a page without its `<head>`, and most search tools return titles and URLs without the SERP layout. `page-audit` now reads title, meta description, canonical, meta robots, Open Graph and JSON-LD from the raw HTML when the tool can return it, and otherwise reports them as "not verifiable from fetch" instead of inferring them from the H1. `eeat-audit` never reports schema as missing without reading the page source. `content-brief`, `keyword-deep-dive`, `featured-snippet-optimizer` and `linkbuilding` no longer present PAA questions, SERP features, Google positions, snippet status, knowledge panels or Domain Rating they could not observe. (#11)
+- **Outdated facts updated.** How-to (retired September 2023) and FAQ (retired May 2026) rich results: markup recommendations stay, but no skill promises those rich results any more. Information Gain patent corrected to US12013887B2. NewsArticle schema is no longer described as a requirement for Google News or Discover. Share of AI Overview citations from top-10 pages updated to 38% (Ahrefs, March 2026). Defunct platforms removed (Google Podcasts, Stitcher, Factual). (#11)
+
+### Fixed
+
+- **Contradictions between files.** Keyword position in the title, answer directly under the H2, spokes before the pillar, page-count thresholds in the linkbuilding phase tree, branded anchor share (40–50%), and the "why"-query snippet guidance now say the same thing everywhere. (#11)
+- **Broken lines and invented links.** Two sentences referring to a removed tool, a garbled `target_snippet` key, and `write-content` / `improve-content` now link only to URLs they actually saw. (#11)
+
 ## [0.2.1] - 2026-09-03
 
 ### Changed
@@ -96,7 +108,8 @@ Initial public release of the SuperSEO Skills pack: 11 opinionated Claude skills
 - Anti-AI-slop ruleset draws on [Wikipedia's AI cleanup project](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), StyloAI's stylometric research, [blader/humanizer](https://github.com/blader/humanizer), and [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)
 - GEO research references the [Princeton / Georgia Tech / AI2 / IIT Delhi GEO paper (Aggarwal et al., KDD 2024)](https://arxiv.org/abs/2311.09735)
 
-[Unreleased]: https://github.com/inhouseseo/superseo-skills/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/inhouseseo/superseo-skills/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/inhouseseo/superseo-skills/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/inhouseseo/superseo-skills/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/inhouseseo/superseo-skills/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/inhouseseo/superseo-skills/releases/tag/v0.1.0
