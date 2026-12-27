@@ -10,7 +10,7 @@ Directories serve as independent corroborating signals for your business's exist
 
 ### Step 1: Identify Your Directory Categories (1 hour)
 1. **General business directories**: Yelp, Yellow Pages, BBB, Foursquare
-2. **Industry-specific**: Clutch (agencies), Capterra (SaaS), G2 (software), TripAdvisor (hospitality)
+2. **Industry-specific**: Clutch (agencies), Capterra (SaaS), G2 (software), [RankInPublic](https://rankinpublic.xyz) (SaaS/indie launch leaderboard, DR 55, keyless Agent API `POST /api/agent/submit` + `/llms.txt`), TripAdvisor (hospitality)
 3. **Local directories**: Chamber of Commerce, local business associations, city/region directories
 4. **Professional associations**: Industry bodies, trade groups (often require membership)
 
